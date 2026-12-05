@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#07111d">
+  <meta name="description" content="NEXT LEGEND - رحلة لاعب كرة القدم من البداية إلى الأسطورة">
+  <title>NEXT LEGEND</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">N</span><div><b>NEXT LEGEND</b><small>ROAD TO GLORY</small></div></div>
+      <div class="season">الموسم 2026 / 27 <span>●</span></div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">رحلتك تبدأ الآن</span>
+          <h1>اصنع <em>أسطورتك</em></h1>
+          <p>من الملاعب المحلية إلى قمة كرة القدم العالمية. كل قرار يصنع مستقبلك.</p>
+          <button id="playBtn" class="primary">ابدأ المباراة <span>←</span></button>
+        </div>
+        <div class="hero-stat"><strong id="ovr">62</strong><small>التقييم العام</small><span>موهبة صاعدة</span></div>
+      </section>
+
+      <section class="player-card panel">
+        <div class="section-head"><div><span class="eyebrow">ملفك الاحترافي</span><h2>اللاعب</h2></div><button id="editName" class="ghost">تعديل الاسم ✎</button></div>
+        <div class="player-info">
+          <div class="avatar">⚽</div>
+          <div class="player-name"><h3 id="playerName">لاعب جديد</h3><p>مهاجم · ST <span class="dot">•</span> مصر</p><small>النادي الحالي: أكاديمية النجوم</small></div>
+          <div class="rating"><b id="rating">62</b><small>OVR</small></div>
+        </div>
+        <div class="progress-grid">
+          <div><span>السرعة</span><b id="pace">68</b><div class="track"><i style="width:68%"></i></div></div>
+          <div><span>التسديد</span><b id="shoot">61</b><div class="track"><i style="width:61%"></i></div></div>
+          <div><span>التمرير</span><b id="pass">56</b><div class="track"><i style="width:56%"></i></div></div>
+          <div><span>المراوغة</span><b id="dribble">64</b><div class="track"><i style="width:64%"></i></div></div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel action-card">
+          <span class="card-icon">🏟️</span><div><span class="eyebrow">التحدي القادم</span><h3>مباراة الدوري</h3><p>أكاديمية النجوم × اتحاد المدينة</p></div>
+          <button id="matchBtn" class="outline">دخول الملعب</button>
+        </article>
+        <article class="panel action-card">
+          <span class="card-icon">📈</span><div><span class="eyebrow">طوّر مستواك</span><h3>مركز التدريب</h3><p>ارفع مهاراتك واستعد للمباريات</p></div>
+          <button id="trainBtn" class="outline">ابدأ التدريب</button>
+        </article>
+      </section>
+
+      <section class="panel career">
+        <div class="section-head"><div><span class="eyebrow">طريق المجد</span><h2>مسيرتك المهنية</h2></div><span class="level">المستوى <b id="level">1</b></span></div>
+        <div class="career-stats">
+          <div><strong id="matches">0</strong><small>مباريات</small></div>
+          <div><strong id="goals">0</strong><small>أهداف</small></div>
+          <div><strong id="fans">120</strong><small>مشجع</small></div>
+          <div><strong id="coins">250</strong><small>نقطة تطوير</small></div>
+        </div>
+        <div class="career-note" id="status">وقّعت أول عقد ناشئ. أثبت نفسك لتحصل على فرصة الاحتراف.</div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="active">⌂<small>الرئيسية</small></button>
+      <button id="navMatch">⚽<small>المباريات</small></button>
+      <button id="navTrain">⚡<small>التدريب</small></button>
+      <button id="navCareer">🏆<small>المسيرة</small></button>
+    </nav>
+  </div>
+
+  <div id="matchScreen" class="overlay hidden">
+    <div class="match-top"><button id="closeMatch" class="close">✕</button><div><b>مباراة تجريبية</b><small>أكاديمية النجوم · الدوري المحلي</small></div><div class="score"><span id="scoreA">0</span> : <span id="scoreB">0</span></div></div>
+    <div id="game3d"></div>
+    <div class="match-hud"><span id="matchClock">00:00</span><span>تحكّم باللاعب وسجّل هدفاً!</span></div>
+    <div class="controls"><div class="move-pad"><button data-move="up">▲</button><div><button data-move="left">◀</button><button data-move="down">▼</button><button data-move="right">▶</button></div></div><div class="skill-pad"><button id="shootBtn">تسديد</button><button id="passBtn">تمرير</button></div></div>
+    <div class="match-actions"><button id="finishMatch" class="primary">إنهاء المباراة</button></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
